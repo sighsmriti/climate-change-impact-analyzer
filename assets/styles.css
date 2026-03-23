@@ -1,0 +1,17 @@
+body {
+    background-color: #eaf6f6;
+}
+
+h1 {
+    color: #1b5e20;
+}
+
+.stButton>button {
+    background-color: #1abc9c;
+    color: white;
+    border-radius: 8px;
+}
+
+.sidebar .sidebar-content {
+    background-color: #d4f1f4;
+}
